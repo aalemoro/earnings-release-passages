@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+edgar_cache/
+*.csv
+!examples/*.csv
+*.xlsx
